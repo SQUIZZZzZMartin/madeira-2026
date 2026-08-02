@@ -7,8 +7,9 @@ dann erscheint es automatisch auf der Website, ohne dass am Code etwas
 geändert werden muss.
 
 Aktuell erwartete Bildplätze (Startseite):
-- hero-madeira.jpg – großes Hero-Bild rechts (Câmara de Lobos / Steilküste)
+- hero-madeira.jpg – full-bleed Hero-Foto (Câmara de Lobos / Steilküste)
 - nav-sehenswuerdigkeiten.jpg – großer Collage-Block
 - nav-reise.jpg – breiter Collage-Block
 - nav-restaurants.jpg – kleiner Collage-Block
+- cta-cabo-girao.jpg – Foto-Band vor dem Footer (Sonnenuntergang, z.B. Cabo Girão)
 - hotel-pestana-fisherman-village.jpg – Buchungen-Seite
