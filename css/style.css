@@ -1,15 +1,15 @@
 :root {
-  --cream: #faf6ef;
-  --cream-dark: #f0e9db;
-  --ink: #2b2622;
-  --ink-soft: #5a5049;
-  --terracotta: #c97b4a;
-  --terracotta-dark: #a8613a;
-  --teal: #1b4b4a;
-  --gold: #e0a944;
-  --line: #e6ddc9;
+  --cream: #eef9f8;
+  --cream-dark: #dcf0ed;
+  --ink: #0f2226;
+  --ink-soft: #456065;
+  --terracotta: #ff6a4d;
+  --terracotta-dark: #e0431f;
+  --teal: #0a3b3a;
+  --gold: #ffb020;
+  --line: #c3e4e0;
   --radius: 18px;
-  --shadow: 0 8px 30px rgba(43, 38, 34, 0.08);
+  --shadow: 0 8px 30px rgba(15, 34, 38, 0.10);
   --max-width: 1100px;
 }
 
@@ -51,7 +51,7 @@ a:hover { text-decoration: underline; }
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(250, 246, 239, 0.92);
+  background: rgba(238, 249, 248, 0.92);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
 }
@@ -217,7 +217,7 @@ section.alt { background: var(--cream-dark); }
 
 .card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 14px 34px rgba(43, 38, 34, 0.12);
+  box-shadow: 0 14px 34px rgba(15, 34, 38, 0.16);
 }
 
 .card .emoji-badge {
