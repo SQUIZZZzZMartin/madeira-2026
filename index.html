@@ -31,15 +31,21 @@
 
   <main>
     <section class="hero">
-      <div class="container">
-        <div class="kicker">Martins und Moritz' Reiseführer</div>
-        <h1>Madeira,<br>18.–24. Oktober 2026</h1>
-        <p class="lead">Sechs Nächte Vater-Sohn-Zeit auf dem Atlantik-Felsen zwischen Europa und Afrika. Steilküsten, Lorbeerwälder, ein Fischerdorf, in dem die Poncha erfunden wurde – und dazwischen so viel Insel, wie in eine Woche passt.</p>
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="kicker">Martins und Moritz' Reiseführer</div>
+          <h1>Madeira,<br>18.–24. Oktober 2026</h1>
+          <p class="lead">Sechs Nächte Vater-Sohn-Zeit auf dem Atlantik-Felsen zwischen Europa und Afrika. Steilküsten, Lorbeerwälder, ein Fischerdorf, in dem die Poncha erfunden wurde – und dazwischen so viel Insel, wie in eine Woche passt.</p>
 
-        <div class="countdown" id="countdown">
-          <div class="box"><div class="num">–</div><div class="label">Tage</div></div>
-          <div class="box"><div class="num">–</div><div class="label">Stunden</div></div>
-          <div class="box"><div class="num">–</div><div class="label">Minuten</div></div>
+          <div class="countdown" id="countdown">
+            <div class="box"><div class="num">–</div><div class="label">Tage</div></div>
+            <div class="box"><div class="num">–</div><div class="label">Stunden</div></div>
+            <div class="box"><div class="num">–</div><div class="label">Minuten</div></div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="images/hero-madeira.jpg" alt="Câmara de Lobos, Madeira" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="hero-media-fallback">Bildplatz: Câmara de Lobos / Steilküste<br><small>erwartet: images/hero-madeira.jpg</small></div>
         </div>
       </div>
     </section>
@@ -81,42 +87,51 @@
           <div class="kicker">Navigation</div>
           <h2>Wonach suchst du?</h2>
         </div>
-        <div class="grid">
-          <a class="card" href="pages/reise.html" style="text-decoration:none;">
-            <div class="emoji-badge" data-n="01"></div>
-            <h3>Reise</h3>
-            <p>Insel, Geschichte, Kultur, Praktisches – alles, was man vor Madeira wissen sollte.</p>
-            <span class="card-link">Ansehen →</span>
+        <div class="collage">
+          <a class="block block--lg block--photo" href="pages/sehenswuerdigkeiten.html">
+            <img src="images/nav-sehenswuerdigkeiten.jpg" alt="" onerror="this.style.display='none';">
+            <div class="block-content">
+              <span class="block-n">04</span>
+              <h3 class="block-title">Sehenswürdigkeiten</h3>
+              <p class="block-desc">Steilküsten, Levadas und die Orte, die man gesehen haben muss.</p>
+            </div>
           </a>
-          <a class="card" href="pages/buchungen.html" style="text-decoration:none;">
-            <div class="emoji-badge" data-n="02"></div>
-            <h3>Buchungen</h3>
-            <p>Kalender, Hotel, Flüge, Aktivitäten – alles auf einen Blick.</p>
-            <span class="card-link">Ansehen →</span>
+          <a class="block block--wide block--photo" href="pages/reise.html">
+            <img src="images/nav-reise.jpg" alt="" onerror="this.style.display='none';">
+            <div class="block-content">
+              <span class="block-n">01</span>
+              <h3 class="block-title">Reise</h3>
+              <p class="block-desc">Insel, Geschichte, Kultur, Praktisches.</p>
+            </div>
           </a>
-          <a class="card" href="pages/tage.html" style="text-decoration:none;">
-            <div class="emoji-badge" data-n="03"></div>
-            <h3>Tage</h3>
-            <p>Ein Kapitel pro Reisetag, mit Zeitplan und Geschichten.</p>
-            <span class="card-link">Ansehen →</span>
+          <a class="block block--tall block--petrol" href="pages/tage.html">
+            <div class="block-content">
+              <span class="block-n">03</span>
+              <h3 class="block-title">Tage</h3>
+              <p class="block-desc">Ein Kapitel pro Reisetag, mit Zeitplan und Geschichten.</p>
+            </div>
           </a>
-          <a class="card" href="pages/sehenswuerdigkeiten.html" style="text-decoration:none;">
-            <div class="emoji-badge" data-n="04"></div>
-            <h3>Sehenswürdigkeiten</h3>
-            <p>Steilküsten, Levadas und die Orte, die man gesehen haben muss.</p>
-            <span class="card-link">Ansehen →</span>
+          <a class="block block--gold" href="pages/buchungen.html">
+            <div class="block-content">
+              <span class="block-n">02</span>
+              <h3 class="block-title">Buchungen</h3>
+              <p class="block-desc">Kalender, Hotel, Flüge.</p>
+            </div>
           </a>
-          <a class="card" href="pages/restaurants.html" style="text-decoration:none;">
-            <div class="emoji-badge" data-n="05"></div>
-            <h3>Restaurants</h3>
-            <p>Wo wir essen – kein Tourifallen-Radar, sondern echte Empfehlungen.</p>
-            <span class="card-link">Ansehen →</span>
+          <a class="block block--photo" href="pages/restaurants.html">
+            <img src="images/nav-restaurants.jpg" alt="" onerror="this.style.display='none';">
+            <div class="block-content">
+              <span class="block-n">05</span>
+              <h3 class="block-title">Restaurants</h3>
+              <p class="block-desc">Echte Empfehlungen, keine Tourifalle.</p>
+            </div>
           </a>
-          <a class="card" href="pages/karten.html" style="text-decoration:none;">
-            <div class="emoji-badge" data-n="06"></div>
-            <h3>Karten</h3>
-            <p>Routen und Wege für jeden Tag.</p>
-            <span class="card-link">Ansehen →</span>
+          <a class="block block--coral" href="pages/karten.html">
+            <div class="block-content">
+              <span class="block-n">06</span>
+              <h3 class="block-title">Karten</h3>
+              <p class="block-desc">Routen für jeden Tag.</p>
+            </div>
           </a>
         </div>
       </div>
