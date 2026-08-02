@@ -1,0 +1,19 @@
+{
+  "name": "Madeira 2026 – Reiseführer",
+  "short_name": "Madeira 26",
+  "description": "Der persönliche Reiseführer von Martin & Moritz für Madeira, 18.–24.10.2026.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf6ef",
+  "theme_color": "#1b4b4a",
+  "lang": "de",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
