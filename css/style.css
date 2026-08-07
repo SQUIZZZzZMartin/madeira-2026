@@ -161,7 +161,7 @@ nav.main-nav a.active {
 .hero-media .hero-media-fallback {
   position: absolute;
   inset: 0;
-  display: flex;
+  display: none;
   align-items: center;
   justify-content: center;
   color: rgba(255, 255, 255, 0.45);
@@ -268,7 +268,7 @@ nav.main-nav a.active {
 .cta-band .script {
   font-size: clamp(2.2rem, 6vw, 3.6rem);
   color: white;
-  margin-bottom: 26px;
+  margin-bottom: 0;
   display: block;
 }
 
@@ -440,14 +440,15 @@ section.alt { background: var(--paper-alt); border-bottom: 2px solid var(--ink);
   display: flex;
   align-items: flex-end;
   text-decoration: none;
-  border: 2px solid var(--ink);
-  box-shadow: var(--shadow-hard);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  border: none;
+  border-radius: 22px;
+  box-shadow: none;
+  transition: transform 0.15s ease;
 }
 
 .block:hover {
-  transform: translate(-3px, -3px);
-  box-shadow: 9px 9px 0 var(--ink);
+  transform: translateY(-4px);
+  box-shadow: none;
   text-decoration: none;
 }
 

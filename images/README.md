@@ -28,9 +28,9 @@ Aktuell erwartete Bildplätze (Startseite + Buchungen), Stand 02.08.2026:
   Pexels: https://www.pexels.com/search/espetada/
   Unsplash: https://unsplash.com/s/photos/portuguese-bbq
 
-- nav-tage.jpg – Collage-Block "Tage" (Ponta de São Lourenço, Wanderweg)
-  Unsplash direkt: https://unsplash.com/photos/4vsRiRl_6RY
-  Unsplash Alternative: https://unsplash.com/photos/upcWCPlYTF4
+- nav-tagesplanung.jpg – großer Collage-Block "Tagesplanung" (jetzt an erster Stelle; Vorschlag: Curral das Freiras/Eira do Serrado, spektakulärer Talblick)
+  Unsplash: https://unsplash.com/s/photos/curral-das-freiras
+  Pexels: https://www.pexels.com/search/curral%20das%20freiras/
 
 - nav-buchungen.jpg – Collage-Block "Buchungen" (Flughafen Funchal/Landebahn)
   Unsplash: https://unsplash.com/s/photos/madeira-airport
