@@ -43,6 +43,22 @@ Aktuell erwartete Bildplätze (Startseite + Buchungen), Stand 02.08.2026:
 - hotel-pestana-fisherman-village.jpg – Buchungen-Seite (echtes Hotel, kein Stock)
   Offizielle Seite: https://www.pestana.com/en/hotel/pestana-fisherman-madeira
 
+Tagesplanung-Übersicht (pages/tage.html), Stand 07.08.2026 – Tag 1, 4, 6, 7
+nutzen bereits vorhandene Fotos wieder (Câmara de Lobos, Pico do Arieiro,
+Levada, Flugzeug). Neu gebraucht:
+
+- day-02.jpg – Tag 2, Paul da Serra (Hochebene/Nebel)
+  Unsplash: https://unsplash.com/s/photos/paul-da-serra
+  Pexels: https://www.pexels.com/search/paul%20da%20serra/
+
+- day-03.jpg – Tag 3, Mercado dos Lavradores (Markt, Funchal)
+  Unsplash direkt: https://unsplash.com/photos/fruit-stand-ARUusQMGmFA
+  Unsplash Suche: https://unsplash.com/s/photos/mercado-dos-lavradores
+
+- day-05.jpg – Tag 5, Ponta de São Lourenço (Steilküste)
+  Unsplash direkt: https://unsplash.com/photos/4vsRiRl_6RY
+  Unsplash Alternative: https://unsplash.com/photos/upcWCPlYTF4
+
 Unsplash und Pexels sind beide kostenlos und lizenzfrei nutzbar.
 
 Weitere Bildplätze kommen noch dazu, sobald Sehenswürdigkeiten, Restaurants
