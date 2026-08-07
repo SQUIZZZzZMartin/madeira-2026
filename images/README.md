@@ -28,6 +28,18 @@ Aktuell erwartete Bildplätze (Startseite + Buchungen), Stand 02.08.2026:
   Pexels: https://www.pexels.com/search/espetada/
   Unsplash: https://unsplash.com/s/photos/portuguese-bbq
 
+- nav-tage.jpg – Collage-Block "Tage" (Ponta de São Lourenço, Wanderweg)
+  Unsplash direkt: https://unsplash.com/photos/4vsRiRl_6RY
+  Unsplash Alternative: https://unsplash.com/photos/upcWCPlYTF4
+
+- nav-buchungen.jpg – Collage-Block "Buchungen" (Flughafen Funchal/Landebahn)
+  Unsplash: https://unsplash.com/s/photos/madeira-airport
+  Pexels: https://www.pexels.com/search/madeira%20airport/
+
+- nav-karten.jpg – Collage-Block "Karten" (Miradouro/Panoramablick)
+  Unsplash: https://unsplash.com/s/photos/madeira-viewpoint
+  Pexels: https://www.pexels.com/search/madeira%20miradouro/
+
 - hotel-pestana-fisherman-village.jpg – Buchungen-Seite (echtes Hotel, kein Stock)
   Offizielle Seite: https://www.pestana.com/en/hotel/pestana-fisherman-madeira
 
