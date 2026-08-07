@@ -495,6 +495,8 @@ section.alt { background: var(--paper-alt); border-bottom: 2px solid var(--ink);
   font-size: 1.2rem;
   line-height: 1.1;
   margin: 0;
+  color: white;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.5);
 }
 
 .block--lg .block-title { font-size: 1.7rem; }
