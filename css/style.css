@@ -81,6 +81,8 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 .brand .dot { color: var(--coral); }
 
+.brand:hover { text-decoration: none; }
+
 .nav-toggle {
   display: none;
   background: none;
