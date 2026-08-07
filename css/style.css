@@ -639,7 +639,7 @@ section.alt { background: var(--paper-alt); border-bottom: 2px solid var(--ink);
   background: white;
   border: 2px solid var(--ink);
   border-left: 6px solid var(--coral);
-  border-radius: 0;
+  border-radius: 16px;
   padding: 16px 20px;
   margin: 24px 0;
   font-size: 0.95rem;
@@ -767,9 +767,9 @@ footer.site-footer {
 .schedule-item {
   background: white;
   border: 2px solid var(--ink);
-  border-radius: 0;
+  border-radius: 16px;
   padding: 14px 18px;
-  box-shadow: var(--shadow-hard-sm);
+  box-shadow: none;
   color: var(--ink);
 }
 
@@ -834,9 +834,9 @@ footer.site-footer {
   width: 100%;
   height: auto;
   display: block;
-  border: 2px solid var(--ink);
-  border-radius: 0;
-  box-shadow: var(--shadow-hard);
+  border: none;
+  border-radius: 22px;
+  box-shadow: none;
   margin: 28px 0;
   object-fit: cover;
 }
