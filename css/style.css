@@ -1058,3 +1058,37 @@ footer.site-footer {
   .article table th, .article table td { padding: 10px 10px; }
   .article table .type, .article table .ticket { white-space: nowrap; }
 }
+
+/* ============================================================
+   Bilder passen sich selbst an (Stand 04.10.2026)
+   Kein Zuschnitt mehr: Hoch- und Querformat werden vollständig
+   gezeigt, die Seite richtet sich nach dem Bild.
+   ============================================================ */
+.tl-photo img,
+.photo img,
+.photo-pair .photo img,
+.content-img {
+  aspect-ratio: auto;
+  object-fit: contain;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: min(600px, 80vh);
+  display: block;
+}
+.content-img { margin-left: auto; margin-right: auto; }
+.tl-photo figure, .photo { width: fit-content; max-width: 100%; }
+.tl-photo figure:has(.img-placeholder[style*="flex"]), .photo:has(.img-placeholder[style*="flex"]) { width: 100%; }
+.tl-photo figcaption, .photo figcaption { max-width: 46ch; }
+
+/* Bildpaare: Spaltenbreite folgt dem Seitenverhältnis, dadurch gleiche Höhe ohne Zuschnitt */
+.photo-pair { grid-template-columns: var(--pair-cols, 1fr 1fr); align-items: start; }
+.photo-pair .photo { width: 100%; }
+.photo-pair .photo img { width: 100%; max-height: none; }
+@media (max-width: 560px) {
+  .photo-pair { grid-template-columns: 1fr; }
+  .photo-pair .photo { width: fit-content; }
+  .photo-pair .photo img { width: auto; max-height: min(600px, 80vh); }
+}
+.facts { background: #fff; gap: 0; }
+.facts > div { box-shadow: 0 0 0 0.5px var(--line); }

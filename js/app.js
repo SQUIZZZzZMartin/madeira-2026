@@ -25,7 +25,28 @@
     });
 
     initCountdown();
+    initPhotoPairs();
   });
+
+  // --- Bildpaare: Spalten nach Seitenverhältnis, damit beide Bilder gleich hoch
+  //     und vollständig sichtbar sind – egal ob Hoch- oder Querformat ---
+  function initPhotoPairs() {
+    document.querySelectorAll(".photo-pair").forEach(function (pair) {
+      var imgs = pair.querySelectorAll("img");
+      if (imgs.length !== 2) return;
+      function update() {
+        var ok = Array.prototype.every.call(imgs, function (i) { return i.naturalWidth > 0; });
+        if (!ok) return;
+        var cols = Array.prototype.map.call(imgs, function (i) {
+          return (i.naturalWidth / i.naturalHeight).toFixed(3) + "fr";
+        });
+        pair.style.setProperty("--pair-cols", cols.join(" "));
+      }
+      imgs.forEach(function (i) {
+        if (i.complete) { update(); } else { i.addEventListener("load", update); }
+      });
+    });
+  }
 
   // --- Countdown zum Reisestart ---
   function initCountdown() {
