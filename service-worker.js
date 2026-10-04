@@ -2,7 +2,7 @@
 // Network-First-Strategie: immer die aktuelle Version laden, wenn online.
 // Nur wenn kein Netz da ist (z.B. Wandern, Flug), wird aus dem Cache bedient.
 
-var CACHE_NAME = "madeira-2026-v2";
+var CACHE_NAME = "madeira-2026-v3";
 
 var CORE_ASSETS = [
   "./",

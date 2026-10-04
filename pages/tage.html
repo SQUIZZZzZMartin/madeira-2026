@@ -31,7 +31,15 @@
   <main class="article">
     <a class="back-link" href="../index.html">← Zur Startseite</a>
     <h1>Tagesplanung</h1>
-    <p>Ein Kapitel pro Reisetag: emotionale Einleitung, Zeitplan, Laufwege. Jeder Tag verlinkt in die Details der Sehenswürdigkeiten und Restaurants.</p>
+    <p>Ein Kapitel pro Reisetag: wann ihr aufsteht, wann ihr losfahrt, wie lange die Fahrt dauert und was euch erwartet. Jede Station ist gekennzeichnet – Wanderung oder Besichtigung – und zeigt, ob das Ticket schon gebucht ist.</p>
+    <div class="legend">
+      <span class="type type--hike">Wanderung</span>
+      <span class="type type--sight">Besichtigung</span>
+      <span class="type type--exp">Erlebnis</span>
+      <span class="type type--food">Essen</span>
+      <span class="ticket ticket--ok">✓ Ticket gebucht</span>
+      <span class="ticket ticket--todo">Noch buchen</span>
+    </div>
 
     <div class="day-grid">
       <a class="day-card block--photo" href="tage/tag-01.html">
@@ -39,6 +47,7 @@
         <div class="block-content">
           <span class="day-kicker">Tag 1 · So, 18.10.</span>
           <h3 class="block-title">Ankunft &amp; Poncha im Bar Filhos do Mar</h3>
+          <div class="day-badges"><span class="type type--base">Anreise</span><span class="type type--exp">Poncha mixen</span></div>
         </div>
       </a>
       <a class="day-card block--photo" href="tage/tag-02.html">
@@ -46,27 +55,31 @@
         <div class="block-content">
           <span class="day-kicker">Tag 2 · Mo, 19.10.</span>
           <h3 class="block-title">Westküste &amp; Paul da Serra</h3>
+          <div class="day-badges"><span class="type type--sight">5 Besichtigungen</span></div>
         </div>
       </a>
       <a class="day-card block--photo" href="tage/tag-03.html">
-        <img src="../images/day-03.jpg" alt="" onerror="this.style.display='none';">
+        <img src="../images/pr1-treppe.jpg" alt="" onerror="this.style.display='none';">
         <div class="block-content">
           <span class="day-kicker">Tag 3 · Di, 20.10.</span>
-          <h3 class="block-title">Funchal: Markt, Kochkurs &amp; Monte</h3>
+          <h3 class="block-title">Stairway to Heaven &amp; Lorbeerwald</h3>
+          <div class="day-badges"><span class="type type--hike">2 Wanderungen</span><span class="ticket ticket--ok">✓ Tickets gebucht</span></div>
         </div>
       </a>
       <a class="day-card block--photo" href="tage/tag-04.html">
-        <img src="../images/nav-reise.jpg" alt="" onerror="this.style.display='none';">
+        <img src="../images/day-03.jpg" alt="" onerror="this.style.display='none';">
         <div class="block-content">
           <span class="day-kicker">Tag 4 · Mi, 21.10.</span>
-          <h3 class="block-title">Canyoning &amp; Pico do Arieiro</h3>
+          <h3 class="block-title">Funchal: Kochkurs, Markt &amp; Monte</h3>
+          <div class="day-badges"><span class="type type--exp">Kochkurs</span><span class="type type--sight">Markt &amp; Monte</span><span class="ticket ticket--todo">Kochkurs noch buchen</span></div>
         </div>
       </a>
       <a class="day-card block--photo" href="tage/tag-05.html">
         <img src="../images/day-05.jpg" alt="" onerror="this.style.display='none';">
         <div class="block-content">
           <span class="day-kicker">Tag 5 · Do, 22.10.</span>
-          <h3 class="block-title">Ponta de São Lourenço, Santana &amp; Porto da Cruz</h3>
+          <h3 class="block-title">Ponta de São Lourenço &amp; Porto da Cruz</h3>
+          <div class="day-badges"><span class="type type--hike">Wanderung</span><span class="ticket ticket--ok">✓ Ticket gebucht</span><span class="type type--sight">Rum-Fabrik</span></div>
         </div>
       </a>
       <a class="day-card block--photo" href="tage/tag-06.html">
@@ -74,6 +87,7 @@
         <div class="block-content">
           <span class="day-kicker">Tag 6 · Fr, 23.10.</span>
           <h3 class="block-title">Levada do Rei &amp; Abschieds-Espetada</h3>
+          <div class="day-badges"><span class="type type--hike">Wanderung</span><span class="ticket ticket--ok">✓ Ticket gebucht</span><span class="type type--sight">Santana</span></div>
         </div>
       </a>
       <a class="day-card block--photo" href="tage/tag-07.html">
@@ -81,6 +95,7 @@
         <div class="block-content">
           <span class="day-kicker">Tag 7 · Sa, 24.10.</span>
           <h3 class="block-title">Abreise</h3>
+          <div class="day-badges"><span class="type type--base">Rückflug 17:05</span></div>
         </div>
       </a>
     </div>
